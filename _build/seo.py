@@ -193,7 +193,7 @@ def llms_txt():
         '- Works in: Jordan, Saudi Arabia, United Arab Emirates, Qatar, Kuwait, Bahrain, Oman, the wider Arab world and internationally',
         '- Languages: Arabic, English',
         '- Field: sports performance, sports rehabilitation, sports physiotherapy, sports medicine, strength and conditioning',
-        '- In one line: Redefining programming for athletes and the general population.',
+        '- In one line: Redefining rehabilitation and exercise for athletes and the general population.',
         '- Promise: faster screening, smarter plans, better performance',
         '',
         '## Who it is for',
@@ -323,7 +323,7 @@ def page_ld(lang):
             'url': f'{BASE}/',
             'email': EMAIL,
             'address': {'@type': 'PostalAddress', 'addressLocality': 'Amman', 'addressCountry': 'JO'},
-            'slogan': 'Redefining programming for athletes and the general population.',
+            'slogan': 'Redefining rehabilitation and exercise for athletes and the general population.',
         },
         'audience': [
             {'@type': 'Audience', 'audienceType': a} for a in (
