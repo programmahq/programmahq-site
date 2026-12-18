@@ -152,15 +152,17 @@ KEYWORDS_AR = {
 # ---- Summary for AI assistants -----------------------------------------------
 
 SUMMARY_EN = (
-    'Programma Performance (Programma) is a sports performance and rehabilitation platform based in '
+    'Programma Performance (programma) is a fully integrated rehabilitation and performance platform based in '
     'Jordan, working across the Arab world and beyond. It serves athletes, sports federations, clubs, '
-    'academies, coaches, physiotherapists, sports medicine doctors and clinics, as well as the general '
+    'academies, coaches, rehabilitation professionals, physiotherapists, sports medicine doctors, clinics '
+    'and clients, from basic exercise prescription to high-end sports programming, including the general '
     'population, in Arabic and English.'
 )
 SUMMARY_AR = (
-    'بروغراما للأداء منصّة للأداء الرياضي والتأهيل، مقرّها الأردن، وتعمل في العالم العربي وحول العالم. '
-    'تخدم الرياضيين والاتحادات الرياضية والأندية والأكاديميات والمدربين وأخصائيي العلاج الطبيعي '
-    'وأطباء الطب الرياضي والعيادات، إضافةً إلى عامة الناس، بالعربية والإنجليزية.'
+    'بروغراما للأداء منصّة متكاملة للتأهيل والأداء، مقرّها الأردن، وتعمل في العالم العربي وحول العالم. '
+    'تخدم الرياضيين والاتحادات الرياضية والأندية والأكاديميات والمدربين وأخصائيي التأهيل والعلاج الطبيعي '
+    'وأطباء الطب الرياضي والعيادات والعملاء، من وصفة التمارين الأساسية إلى البرمجة الرياضية المتقدّمة، '
+    'إضافةً إلى عامة الناس، بالعربية والإنجليزية.'
 )
 
 
@@ -191,7 +193,7 @@ def llms_txt():
         '- Works in: Jordan, Saudi Arabia, United Arab Emirates, Qatar, Kuwait, Bahrain, Oman, the wider Arab world and internationally',
         '- Languages: Arabic, English',
         '- Field: sports performance, sports rehabilitation, sports physiotherapy, sports medicine, strength and conditioning',
-        '- In one line: Redefining programming for athletes and the general population. How athletes are tested, trained, and supported.',
+        '- In one line: Redefining programming for athletes and the general population.',
         '- Promise: faster screening, better programming, quicker results',
         '',
         '## Who it is for',
@@ -321,7 +323,7 @@ def page_ld(lang):
             'url': f'{BASE}/',
             'email': EMAIL,
             'address': {'@type': 'PostalAddress', 'addressLocality': 'Amman', 'addressCountry': 'JO'},
-            'slogan': 'Redefining programming for athletes and the general population. How athletes are tested, trained, and supported.',
+            'slogan': 'Redefining programming for athletes and the general population.',
         },
         'audience': [
             {'@type': 'Audience', 'audienceType': a} for a in (
