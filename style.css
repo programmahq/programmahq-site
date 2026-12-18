@@ -1,0 +1,186 @@
+/* Programma landing page. Colours from the app (src/constants/design.ts). */
+:root {
+  /* White, ink and the app's purple (design.ts C.text, C.muted, C.blue). */
+  --bg: #ffffff;
+  --ink: #0f172a;
+  --ink-70: #475569;
+  --ink-45: #64748b;
+  --line: rgba(15, 23, 42, 0.1);
+  --accent: #6366f1;
+
+  --display: 'Barlow Condensed', 'IBM Plex Sans Arabic', sans-serif;
+  --body: 'Plus Jakarta Sans', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+  --pad: clamp(20px, 5vw, 56px);
+}
+
+[lang='ar'] {
+  --display: 'IBM Plex Sans Arabic', sans-serif;
+  --body: 'IBM Plex Sans Arabic', system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body { height: 100%; }
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; text-decoration: none; }
+a:hover { color: var(--ink); }
+
+.page {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  padding: var(--pad);
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Top bar */
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.wordmark {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+}
+
+.lang {
+  font-size: 14px;
+  color: var(--ink-45);
+  transition: color 0.2s;
+}
+.lang:lang(ar) { font-family: 'IBM Plex Sans Arabic', sans-serif; }
+.lang:lang(en) { font-family: 'Plus Jakarta Sans', sans-serif; }
+
+/* Main */
+.main {
+  align-self: center;
+  padding: clamp(64px, 12vh, 140px) 0;
+  max-width: 820px;
+}
+
+
+h1 {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: clamp(52px, 10vw, 128px);
+  line-height: 0.92;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  margin-bottom: 36px;
+}
+h1 span { display: block; color: var(--accent); font-weight: 300; }
+
+[lang='ar'] h1 {
+  font-size: clamp(44px, 8vw, 96px);
+  line-height: 1.15;
+  font-weight: 500;
+}
+[lang='ar'] h1 span { font-weight: 300; }
+
+.lead {
+  font-size: clamp(18px, 2vw, 21px);
+  line-height: 1.55;
+  color: var(--ink-70);
+  max-width: 34ch;
+  margin-bottom: 40px;
+}
+[lang='ar'] .lead { max-width: 38ch; line-height: 1.8; }
+
+.for {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 28px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+  color: var(--accent);
+}
+
+/* Footer */
+.foot {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px 24px;
+  font-size: 13px;
+  color: var(--ink-45);
+}
+.foot a { transition: color 0.2s; }
+.foot a:hover, .lang:hover { color: var(--accent); }
+
+@media (max-width: 560px) {
+  .foot { flex-direction: column; }
+}
+
+/* About: quiet dropdowns below the keywords */
+.about {
+  margin-top: 72px;
+  border-top: 1px solid var(--line);
+}
+
+.about h2 {
+  font-family: 'Barlow Condensed', 'IBM Plex Sans Arabic', sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--accent);
+  padding: 28px 0 8px;
+}
+[lang='ar'] .about h2 { letter-spacing: 0; font-size: 15px; }
+
+.about details { border-bottom: 1px solid var(--line); }
+
+.about summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 0;
+  font-size: 16px;
+  color: var(--ink);
+}
+.about summary::-webkit-details-marker { display: none; }
+
+.about summary::after {
+  content: '';
+  flex: none;
+  width: 7px;
+  height: 7px;
+  border-right: 1.5px solid var(--ink-45);
+  border-bottom: 1.5px solid var(--ink-45);
+  transform: translateY(-2px) rotate(45deg);
+  transition: transform 0.2s;
+}
+.about details[open] summary::after { transform: translateY(2px) rotate(-135deg); }
+.about summary:hover::after { border-color: var(--accent); }
+
+.about .answer {
+  padding: 0 0 24px;
+  max-width: 62ch;
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--ink-70);
+}
+.about .answer p + p { margin-top: 12px; }
+.about .answer a { color: var(--accent); }
+[lang='ar'] .about .answer { line-height: 1.9; }
