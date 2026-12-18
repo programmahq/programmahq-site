@@ -16,11 +16,9 @@ EN = {
     'heading': 'About programma',
     'url': 'https://programmahq.com/',
     'faq': [
-        ('What is programma?', ['Integrated platform · Rehabilitation · Performance']),
-        ('Who is it for?', ['Rehabilitation professionals · Sports medicine doctors · Clinics · Coaches · '
-                            'Clubs · Academies · Federations · Athletes · Clients']),
+        ('What is programma?', ['Platform · Knowledge base · Rehabilitation · Performance']),
+        ('Who is it for?', ['Rehabilitation professionals · Coaches · Athletes · General population']),
         ('What does it cover?', ['Assessment · Analytics · Programming · Treatment · Prevention']),
-        ('Which clients?', ['General population · Exercise prescription · Athletes · Sports programming']),
         ('Where?', ['Jordan · Arab world · Worldwide']),
     ],
 }
@@ -30,11 +28,9 @@ AR = {
     'heading': 'عن بروغراما',
     'url': 'https://programmahq.com/ar/',
     'faq': [
-        ('ما هي بروغراما؟', ['منصّة متكاملة · تأهيل · أداء']),
-        ('لمن؟', ['أخصائيو التأهيل · أطباء الطب الرياضي · العيادات · المدربون · الأندية · '
-                  'الأكاديميات · الاتحادات · الرياضيون · العملاء']),
+        ('ما هي بروغراما؟', ['منصّة · قاعدة معرفية · تأهيل · أداء']),
+        ('لمن؟', ['أخصائيو التأهيل · المدربون · الرياضيون · عامة الناس']),
         ('ماذا تشمل؟', ['تقييم · تحليلات · برمجة · علاج · وقاية']),
-        ('أي عملاء؟', ['عامة الناس · وصفة التمارين · الرياضيون · البرمجة الرياضية']),
         ('أين؟', ['الأردن · العالم العربي · حول العالم']),
     ],
 }

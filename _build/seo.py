@@ -194,7 +194,7 @@ def llms_txt():
         '- Languages: Arabic, English',
         '- Field: sports performance, sports rehabilitation, sports physiotherapy, sports medicine, strength and conditioning',
         '- In one line: Redefining programming for athletes and the general population.',
-        '- Promise: faster screening, better programming, quicker results',
+        '- Promise: faster screening, smarter plans, better performance',
         '',
         '## Who it is for',
         '',
