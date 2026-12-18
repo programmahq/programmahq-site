@@ -19,9 +19,7 @@ EN = {
         ('What is programma?', ['Integrated platform · Rehabilitation · Performance']),
         ('Who is it for?', ['Rehabilitation professionals · Sports medicine doctors · Clinics · Coaches · '
                             'Clubs · Academies · Federations · Athletes · Clients']),
-        ('What does it cover?', ['Evidence-based treatment protocols · Sport and exercise programming · '
-                                 'Performance testing · Injury prevention · Rehabilitation · Return to play · '
-                                 'Strength and conditioning · Sports physiotherapy']),
+        ('What does it cover?', ['Assessment · Analytics · Programming · Treatment · Prevention']),
         ('Which clients?', ['General population · Exercise prescription · Athletes · Sports programming']),
         ('Where?', ['Jordan · Arab world · Worldwide']),
     ],
@@ -35,9 +33,7 @@ AR = {
         ('ما هي بروغراما؟', ['منصّة متكاملة · تأهيل · أداء']),
         ('لمن؟', ['أخصائيو التأهيل · أطباء الطب الرياضي · العيادات · المدربون · الأندية · '
                   'الأكاديميات · الاتحادات · الرياضيون · العملاء']),
-        ('ماذا تشمل؟', ['بروتوكولات علاج قائمة على الأدلة · برمجة التمارين والرياضة · اختبارات الأداء · '
-                        'الوقاية من الإصابات · التأهيل · العودة إلى الملاعب · القوة والإعداد البدني · '
-                        'العلاج الطبيعي الرياضي']),
+        ('ماذا تشمل؟', ['تقييم · تحليلات · برمجة · علاج · وقاية']),
         ('أي عملاء؟', ['عامة الناس · وصفة التمارين · الرياضيون · البرمجة الرياضية']),
         ('أين؟', ['الأردن · العالم العربي · حول العالم']),
     ],

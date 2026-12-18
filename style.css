@@ -8,14 +8,14 @@
   --line: rgba(15, 23, 42, 0.1);
   --accent: #6366f1;
 
-  --display: 'Barlow Condensed', 'IBM Plex Sans Arabic', sans-serif;
-  --body: 'Plus Jakarta Sans', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+  --display: 'Manrope', 'Readex Pro', sans-serif;
+  --body: 'Manrope', 'Readex Pro', system-ui, sans-serif;
   --pad: clamp(20px, 5vw, 56px);
 }
 
 [lang='ar'] {
-  --display: 'IBM Plex Sans Arabic', sans-serif;
-  --body: 'IBM Plex Sans Arabic', system-ui, sans-serif;
+  --display: 'Readex Pro', sans-serif;
+  --body: 'Readex Pro', system-ui, sans-serif;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -52,10 +52,10 @@ a:hover { color: var(--ink); }
 }
 
 .wordmark {
-  font-family: 'Barlow Condensed', sans-serif;
-  font-weight: 500;
-  font-size: 18px;
-  letter-spacing: 0.28em;
+  font-family: 'Manrope', sans-serif;
+  font-weight: 700;
+  font-size: 19px;
+  letter-spacing: -0.02em;
 }
 
 .lang {
@@ -63,8 +63,8 @@ a:hover { color: var(--ink); }
   color: var(--ink-45);
   transition: color 0.2s;
 }
-.lang:lang(ar) { font-family: 'IBM Plex Sans Arabic', sans-serif; }
-.lang:lang(en) { font-family: 'Plus Jakarta Sans', sans-serif; }
+.lang:lang(ar) { font-family: 'Readex Pro', sans-serif; }
+.lang:lang(en) { font-family: 'Manrope', sans-serif; }
 
 /* Main */
 .main {
@@ -76,10 +76,10 @@ a:hover { color: var(--ink); }
 
 h1 {
   font-family: var(--display);
-  font-weight: 400;
-  font-size: clamp(52px, 10vw, 128px);
-  line-height: 0.92;
-  letter-spacing: 0.01em;
+  font-weight: 600;
+  font-size: clamp(52px, 9vw, 112px);
+  line-height: 1;
+  letter-spacing: -0.045em;
   margin-bottom: 36px;
 }
 h1 span { display: block; color: var(--accent); font-weight: 300; }
@@ -88,6 +88,7 @@ h1 span { display: block; color: var(--accent); font-weight: 300; }
   font-size: clamp(44px, 8vw, 96px);
   line-height: 1.15;
   font-weight: 500;
+  letter-spacing: 0;
 }
 [lang='ar'] h1 span { font-weight: 300; }
 
@@ -134,10 +135,10 @@ h1 span { display: block; color: var(--accent); font-weight: 300; }
 }
 
 .about h2 {
-  font-family: 'Barlow Condensed', 'IBM Plex Sans Arabic', sans-serif;
-  font-weight: 400;
-  font-size: 13px;
-  letter-spacing: 0.28em;
+  font-family: var(--body);
+  font-weight: 600;
+  font-size: 12px;
+  letter-spacing: 0.12em;
   color: var(--accent);
   padding: 28px 0 8px;
 }
