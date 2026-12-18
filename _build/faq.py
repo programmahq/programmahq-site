@@ -16,15 +16,14 @@ EN = {
     'heading': 'About programma',
     'url': 'https://programmahq.com/',
     'faq': [
-        ('What is programma?', ['A fully integrated platform that streamlines the entire rehabilitation '
-                                'and performance process.']),
-        ('Who is it for?', ['For rehabilitation professionals, sports medicine doctors, clinics, coaches, '
-                            'clubs, academies, federations, athletes, and clients.']),
-        ('What does it cover?', ['Evidence-based treatment protocols, sport and exercise programming, '
-                                 'performance testing, injury prevention, rehabilitation, return to play, '
-                                 'strength and conditioning, sports physiotherapy.']),
-        ('Which clients?', ['Anyone requiring basic exercise prescription to high-end sports programming.']),
-        ('Where?', ['Based in Jordan, working across the Arab world and beyond.']),
+        ('What is programma?', ['Integrated platform · Rehabilitation · Performance']),
+        ('Who is it for?', ['Rehabilitation professionals · Sports medicine doctors · Clinics · Coaches · '
+                            'Clubs · Academies · Federations · Athletes · Clients']),
+        ('What does it cover?', ['Evidence-based treatment protocols · Sport and exercise programming · '
+                                 'Performance testing · Injury prevention · Rehabilitation · Return to play · '
+                                 'Strength and conditioning · Sports physiotherapy']),
+        ('Which clients?', ['General population · Exercise prescription · Athletes · Sports programming']),
+        ('Where?', ['Jordan · Arab world · Worldwide']),
     ],
 }
 
@@ -33,14 +32,14 @@ AR = {
     'heading': 'عن بروغراما',
     'url': 'https://programmahq.com/ar/',
     'faq': [
-        ('ما هي بروغراما؟', ['منصّة متكاملة تُبسّط مسار التأهيل والأداء بالكامل.']),
-        ('لمن؟', ['لأخصائيي التأهيل، وأطباء الطب الرياضي، والعيادات، والمدربين، والأندية، '
-                  'والأكاديميات، والاتحادات، والرياضيين، والعملاء.']),
-        ('ماذا تشمل؟', ['بروتوكولات علاج قائمة على الأدلة، وبرمجة التمارين والرياضة، واختبارات الأداء، '
-                        'والوقاية من الإصابات، والتأهيل، والعودة إلى الملاعب، والقوة والإعداد البدني، '
-                        'والعلاج الطبيعي الرياضي.']),
-        ('أي عملاء؟', ['كل من يحتاج إلى وصفة تمارين أساسية وصولًا إلى برمجة رياضية متقدّمة.']),
-        ('أين؟', ['مقرّنا الأردن، ونعمل في العالم العربي وحول العالم.']),
+        ('ما هي بروغراما؟', ['منصّة متكاملة · تأهيل · أداء']),
+        ('لمن؟', ['أخصائيو التأهيل · أطباء الطب الرياضي · العيادات · المدربون · الأندية · '
+                  'الأكاديميات · الاتحادات · الرياضيون · العملاء']),
+        ('ماذا تشمل؟', ['بروتوكولات علاج قائمة على الأدلة · برمجة التمارين والرياضة · اختبارات الأداء · '
+                        'الوقاية من الإصابات · التأهيل · العودة إلى الملاعب · القوة والإعداد البدني · '
+                        'العلاج الطبيعي الرياضي']),
+        ('أي عملاء؟', ['عامة الناس · وصفة التمارين · الرياضيون · البرمجة الرياضية']),
+        ('أين؟', ['الأردن · العالم العربي · حول العالم']),
     ],
 }
 
