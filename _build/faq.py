@@ -19,7 +19,7 @@ EN = {
         ('What is programma?', ['Platform · Knowledge base · Rehabilitation · Performance']),
         ('Who is it for?', ['Rehabilitation professionals · Coaches · Athletes · General population']),
         ('What does it cover?', ['Assessment · Analytics · Programming · Treatment · Prevention']),
-        ('Where?', ['Jordan · Arab world · Worldwide']),
+        ('Where?', ['Jordan · Arabia · World']),
     ],
 }
 
@@ -31,7 +31,7 @@ AR = {
         ('ما هي بروغراما؟', ['منصّة · قاعدة معرفية · تأهيل · أداء']),
         ('لمن؟', ['أخصائيو التأهيل · المدربون · الرياضيون · عامة الناس']),
         ('ماذا تشمل؟', ['تقييم · تحليلات · برمجة · علاج · وقاية']),
-        ('أين؟', ['الأردن · العالم العربي · حول العالم']),
+        ('أين؟', ['الأردن · الوطن العربي · العالم']),
     ],
 }
 
